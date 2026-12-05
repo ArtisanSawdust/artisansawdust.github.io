@@ -1,6 +1,6 @@
 AUTHOR = 'Morgan Prior'
 SITENAME = 'ArtisanSawdust'
-SITEURL = "http://artisansawdust.github.io"
+SITEURL = "https://artisansawdust.github.io"
 
 PATH = "content"
 
